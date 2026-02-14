@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tentang Kami - Mandhi Sultan</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .about-section {
+            display: flex;
+            align-items: center;
+            gap: 40px;
+            text-align: left;
+            margin-bottom: 50px;
+        }
+        .about-image {
+            flex: 1;
+        }
+        .about-image img {
+            width: 100%;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        .about-text {
+            flex: 1;
+        }
+        .value-item {
+            margin-bottom: 20px;
+            padding-left: 15px;
+            border-left: 4px solid #8B0000;
+        }
+        @media (max-width: 768px) {
+            .about-section {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>TENTANG KAMI</h1>
+        <p>Warisan Rasa Timur Tengah di Meja Anda</p>
+    </header>
+
+    <nav>
+        <a href="home.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="menu.html">Menu</a>
+        <a href="promo.html">Promo</a>
+        <a href="testimoni.html">Testimoni</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="container">
+        <section class="about-section">
+            <div class="about-image">
+                <img src="boxmandhi.PNG" alt="Mandhi Karimah">
+            </div>
+            <div class="about-text">
+                <h2>Cerita Mandhi Karimah</h2>
+                <p>Berawal dari kecintaan kami terhadap kuliner khas Timur Tengah, <b>Mandhi Karimah</b> hadir untuk membawa kemewahan rasa hidangan para raja ke Indonesia. Kami percaya bahwa makanan bukan sekadar pengganjal lapar, melainkan sebuah pengalaman budaya.</p>
+            </div>
+        </section>
+
+        <hr style="border: 0; border-top: 1px solid #eee; margin: 40px 0;">
+
+        <section>
+            <h2 style="margin-bottom: 40px;">Mengapa Memilih Kami?</h2>
+            <div class="grid">
+                <div class="value-item">
+                    <h3>Rempah Autentik</h3>
+                    <p>Kami mengimpor langsung campuran rempah khusus dari Timur Tengah untuk menjaga keaslian rasa.</p>
+                </div>
+                <div class="value-item">
+                    <h3>Daging Pilihan</h3>
+                    <p>Hanya menggunakan daging kambing muda dan ayam segar berkualitas tinggi setiap harinya.</p>
+                </div>
+                <div class="value-item">
+                    <h3>Higienis & Halal</h3>
+                    <p>Seluruh proses pengolahan kami mengikuti standar kebersihan yang ketat dan 100% Halal.</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <div class="footer">
+        <p>&copy; 2026 Mandhi Karimah  - Cita Rasa Khas Timur Tengah</p>
+    </div>
+
+</body>
+</html>

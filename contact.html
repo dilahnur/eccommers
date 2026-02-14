@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontak & Reservasi - Mandhi Sultan</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .contact-wrapper {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            text-align: left;
+            margin-top: 30px;
+        }
+        .contact-info, .order-form {
+            flex: 1;
+            min-width: 300px;
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+        }
+        input, textarea, select {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0 20px 0;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            font-family: 'Poppins', sans-serif;
+        }
+        .btn-wa {
+            background-color: #25d366; /* Warna Hijau WhatsApp */
+            border: none;
+            width: 100%;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        .btn-wa:hover {
+            background-color: #128c7e;
+            box-shadow: 0 5px 15px rgba(37, 211, 102, 0.4);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>HUBUNGI KAMI</h1>
+        <p>Pesan Sekarang & Nikmati Kelezatannya</p>
+    </header>
+
+    <nav>
+        <a href="home.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="menu.html">Menu</a>
+        <a href="promo.html">Promo</a>
+        <a href="testimoni.html">Testimoni</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="container">
+        <h2>Siap Melayani Anda</h2>
+        
+        <div class="contact-wrapper">
+            <div class="contact-info">
+                <h3>Lokasi Resto</h3>
+                <p>📍 Jl. Raya Laladon No.18, Laladon, Kec. Ciomas, Kabupaten Bogor, Jawa Barat 16610</p>
+                <br>
+                <h3>Jam Operasional</h3>
+                <p>🕒 Setiap Hari: 10.00 - 22.00 WIB</p>
+                <br>
+                <h3>Email</h3>
+                <p>📧 cs@mandhikarimah.com</p>
+            </div>
+
+            <div class="order-form">
+                <h3>Form Pemesanan Cepat</h3>
+                <label>Nama Anda</label>
+                <input type="text" id="nama" placeholder="Contoh: Budi">
+                
+                <label>Pilih Menu</label>
+                <select id="produk">
+                    <option value="Mandhi Kambing">Mandhi Kambing (Rp 70.000)</option>
+                    <option value="Mandhi Ayam">Mandhi Ayam (Rp 30.000)</option>
+                    <option value="Paket Sultan (4 Orang)">Paket Ayam Nampan Sedang (Rp 160.000)</option>
+                </select>
+
+                <label>Alamat Pengiriman</label>
+                <textarea id="alamat" rows="3" placeholder="Tulis alamat lengkap..."></textarea>
+
+                <button onclick="kirimWA()" class="btn btn-wa">Kirim ke WhatsApp</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <p>&copy; 2026 Mandhi Karimah  - Cita Rasa Khas Timur Tengah</p>
+    </div>
+
+<script src="script.js"></script>
+</body>
+</html>
